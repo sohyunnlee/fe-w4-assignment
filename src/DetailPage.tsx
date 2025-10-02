@@ -4,16 +4,17 @@ import { useParams, Link } from "react-router-dom";
 type RecipeFull = {
   id: number;
   name: string;
-  image?: string;
+  image: string;
   ingredients: string[];
   instructions: string[];
-  prepTimeMinutes?: number;
-  cookTimeMinutes?: number;
-  difficulty?: string;
-  cuisine?: string;
-  caloriesPerServing?: number;
-  rating?: number;
-  tags?: string[];
+  prepTimeMinutes: number;
+  cookTimeMinutes: number;
+  difficulty: string;
+  cuisine: string;
+  mealType: string[];
+  caloriesPerServing: number;
+  rating: number;
+  tags: string[];
 };
 
 export default function DetailPage() {
